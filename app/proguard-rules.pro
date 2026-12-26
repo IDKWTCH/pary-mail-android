@@ -1,0 +1,3 @@
+-keep class cd.cc.pary.mail.** { *; }
+-dontwarn okhttp3.**
+-dontwarn okio.**
